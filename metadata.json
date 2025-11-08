@@ -1,0 +1,5 @@
+{
+  "name": "AdminKelas Offline",
+  "description": "AdminKelas Offline adalah aplikasi administrasi wali kelas lengkap yang berjalan 100% di browser Anda tanpa memerlukan koneksi internet. Semua data—mulai dari biodata siswa, absensi, nilai, hingga rapor—disimpan dengan aman dalam satu file database di komputer Anda, memberikan privasi total dan akses instan kapan saja.",
+  "requestFramePermissions": []
+}
